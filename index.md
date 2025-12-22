@@ -2,7 +2,7 @@
 layout: project_page
 permalink: /
 
-title: 딥페이크 생성 방지를 위한 확산 모델 맞춤형 방어 기법 연구
+title: 시각적 품질 보존 및 이미지 변환 강건성을 고려한 생성 모델 기반 딥페이크 방어 기법
 authors:
     Yeongmin Ko
 affiliations:
