@@ -16,12 +16,12 @@
 <meta property="og:image:alt" content="오리와 토끼가 가득 찬 게임 속 크레인에서 인형을 들어 올린 순간">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="city.css">
+<link rel="stylesheet" href="city.css?v=films1">
 <link rel="preload" as="font" type="font/ttf" href="jua.ttf" crossorigin>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"VideoGame","name":"도시 속 인형뽑기: 3D 크레인 게임","alternateName":"Claw City","operatingSystem":"Android","applicationCategory":"GameApplication","image":"https://psleon24.github.io/claw-city/crane.jpg","url":"https://psleon24.github.io/claw-city/","installUrl":"https://play.google.com/store/apps/details?id=com.yeongmin.clawcity","gamePlatform":"Android","playMode":["SinglePlayer","MultiPlayer"]}
 </script>
-<script src="city.js" defer></script>
+<script src="city.js?v=films1" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -50,6 +50,7 @@
     <p id="msg" role="status" aria-live="polite"></p>
     <input id="copy" aria-label="초대 링크" hidden readonly>
     <small data-en="Android · Rated 15+ in Korea · Contains ads · Player chat">Android · 15세 이상 · 광고 포함 · 사용자 간 상호작용</small>
+    <div class="watch"><a href="#videos"><svg aria-hidden="true"><use href="#play"/></svg><span data-en="Watch gameplay and the slow replay">홍대 플레이 영상과 슬로모션 보기</span></a></div>
   </div>
   <div class="cabinet">
     <svg class="spark one"><use href="#star"/></svg><svg class="spark two"><use href="#star"/></svg>
@@ -75,6 +76,31 @@
 </section>
 <section id="tour">
  <div class="wrap">
+   <section id="videos" aria-labelledby="film-title">
+     <div class="eyebrow"><i></i> GAMEPLAY</div>
+     <h2 id="film-title" data-en="One last try. Or maybe two.">딱 한 판만 하려고 했는데…</h2>
+     <div class="movies">
+       <figure>
+         <video controls playsinline preload="none" width="1920" height="1080" poster="films/hongdae.jpg" src="films/hongdae.mp4" aria-labelledby="tour-title">
+           <track kind="captions" srclang="ko" label="한국어" src="films/hongdae.ko.vtt">
+           <track kind="captions" srclang="en" label="English" src="films/hongdae.en.vtt">
+         </video>
+         <figcaption><span id="tour-title" data-en="Hongdae in 30 seconds">홍대에서 보낸 하루 · 30초</span><a href="https://youtu.be/Whwdt4vxEB8">YouTube ↗</a></figcaption>
+       </figure>
+       <figure id="short">
+         <video controls playsinline preload="none" width="1080" height="1920" poster="films/claw-replay.jpg" src="films/claw-replay.mp4" aria-labelledby="short-title">
+           <track kind="captions" srclang="ko" label="한국어" src="films/claw-replay.ko.vtt">
+           <track kind="captions" srclang="en" label="English" src="films/claw-replay.en.vtt">
+         </video>
+         <figcaption><span id="short-title" data-en="So close! · 15s">아깝다! · 15초</span><a href="https://youtube.com/shorts/la5HI59ll88">Shorts ↗</a></figcaption>
+       </figure>
+     </div>
+     <div class="movie-end">
+       <div><h3 data-en="Go for the bear again, or try the duck?">갈색 인형 한 번 더? 이번엔 노란 오리?</h3>
+       <p data-en="Footage from Claw City with test characters. Music by Claw City · Seoul Frequency">게임 플레이와 테스트 캐릭터 촬영분을 편집했습니다. 음악은 게임 수록곡 ‘Seoul Frequency’입니다.</p></div>
+       <a class="primary" href="https://play.google.com/store/apps/details?id=com.yeongmin.clawcity&amp;referrer=utm_source%3Dclaw_city%26utm_medium%3Dvideo%26utm_campaign%3Dhongdae9"><svg aria-hidden="true"><use href="#store"/></svg><span data-en="Get it on Google Play">Google Play에서 받기</span></a>
+     </div>
+   </section>
    <div class="eyebrow"><i></i> PLAY GUIDE</div>
    <h2 data-en="A night in Claw City">오늘 밤, 어디부터 갈까요?</h2>
    <div class="gallery">

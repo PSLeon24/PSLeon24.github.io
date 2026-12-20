@@ -28,6 +28,14 @@ if (['friend','reel','meet','calendar'].includes(campaign)){
   }
 }
 const loop=$('loop'), dialog=$('movie'), clip=dialog.querySelector('video');
+const films = [...document.querySelectorAll('.movies video')];
+for(const film of films){
+  if(english)film.querySelector('track[srclang="en"]').default=true;
+  film.addEventListener('play',()=>{
+    for(const other of films)if(other!==film)other.pause();
+  });
+}
+clip.addEventListener('play',()=>films.forEach(film=>film.pause()));
 let resume=false;
 const toggle=$('toggle');
 function updateToggle(){
