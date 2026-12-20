@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claw City//Hongdae//KO
+BEGIN:VEVENT
+UID:clawcity-saturday@psleon24.github.io
+DTSTAMP:20261220T110000Z
+DTSTART:20261226T120000Z
+DTEND:20261226T123000Z
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:도시 속 인형뽑기 · 게임 안에서 만나요
+LOCATION:게임 속 홍대입구역 9번 출구
+URL:https://psleon24.github.io/claw-city/?from=calendar
+END:VEVENT
+END:VCALENDAR
